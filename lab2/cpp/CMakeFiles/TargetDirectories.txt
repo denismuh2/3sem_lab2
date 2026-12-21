@@ -1,0 +1,3 @@
+/home/denis/Desktop/lab2/cpp/CMakeFiles/dbms-cpp.dir
+/home/denis/Desktop/lab2/cpp/CMakeFiles/edit_cache.dir
+/home/denis/Desktop/lab2/cpp/CMakeFiles/rebuild_cache.dir
